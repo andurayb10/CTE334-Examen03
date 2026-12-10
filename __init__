@@ -1,0 +1,5 @@
+# -*- coding: utf-8 -*-
+def classFactory(iface):
+    """Carga la clase GeoprocesoPlugin desde geoproceso_plugin.py."""
+    from .geoproceso_plugin import GeoprocesoPlugin
+    return GeoprocesoPlugin(iface)

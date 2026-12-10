@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+<class>GeoprocesoPluginDialogBase</class>
+<widget class="QDialog" name="GeoprocesoPluginDialogBase">
+<property name="geometry">
+<rect>
+<x>0</x>
+<y>0</y>
+<width>420</width>
+<height>230</height>
+</rect>
+</property>
+<property name="windowTitle">
+<string>Rios Geoproceso</string>
+</property>
+<layout class="QVBoxLayout" name="verticalLayout">
+<item>
+<widget class="QLabel" name="lblEntrada">
+<property name="text">
+<string>Capa de entrada (red hídrica)</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QgsMapLayerComboBox" name="cmbEntrada"/>
+</item>
+<item>
+<widget class="QLabel" name="lblCorte">
+<property name="text">
+<string>Capa de corte (departamento)</string>
+</property>
+</widget>
+</item>
+<item>
+<widget class="QgsMapLayerComboBox" name="cmbCorte"/>
+</item>
+<item>
+<widget class="QDialogButtonBox" name="button_box">
+<property name="orientation">
+<enum>Qt::Horizontal</enum>
+</property>
+<property name="standardButtons">
+<set>QDialogButtonBox::Cancel|QDialogButtonBox::Ok</set>
+</property>
+</widget>
+</item>
+</layout>
+</widget>
+<customwidgets>
+<customwidget>
+<class>QgsMapLayerComboBox</class>
+<extends>QComboBox</extends>
+<header>qgsmaplayercombobox.h</header>
+</customwidget>
+</customwidgets>
+<resources/>
+<connections>
+<connection>
+<sender>button_box</sender>
+<signal>accepted()</signal>
+<receiver>GeoprocesoPluginDialogBase</receiver>
+<slot>accept()</slot>
+</connection>
+<connection>
+<sender>button_box</sender>
+<signal>rejected()</signal>
+<receiver>GeoprocesoPluginDialogBase</receiver>
+<slot>reject()</slot>
+</connection>
+</connections>
+</ui>
